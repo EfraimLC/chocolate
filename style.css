@@ -1,0 +1,108 @@
+body {
+    background-color: rgba(212, 145, 58, 0.795);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 19px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+    border: solid 3px wheat;
+    background-color: rgb(202, 156, 56);
+    color: rgba(197, 110, 10, 0.774);
+    margin: 26px;
+}
+
+.a1 {
+    background-color: bisque;
+    color: black;
+    border: solid 3px saddlebrown;
+    border-radius: 20px 20px 20px 0px;
+    padding: 3px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+.a2{
+     background-color: bisque;
+    color: black;
+    border: solid 3px saddlebrown;
+    border-radius: 20px 0px;
+    padding: 3px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+.a3{
+     background-color: bisque;
+    color: black;
+    border: solid 3px saddlebrown;
+    border-radius: 0px 20px;
+    padding: 3px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+.a4{
+     background-color: bisque;
+    color: black;
+    border: solid 3px saddlebrown;
+    border-radius: 20px 20px 0px;
+    padding: 3px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+section {
+
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+
+#art1 {
+    background-color: burlywood;
+    color: cornsilk;
+    padding: 30px;
+    width: 3000px;
+    display: flex;
+    flex-direction: column;
+    border: solid 3px;
+    border-radius: 9px;
+}
+
+#art2 {
+    background-color: burlywood;
+    color: cornsilk;
+    padding: 30px;
+    width: 3000px;
+    display: flex;
+    flex-direction: column;
+    border: solid 3px;
+    border-radius: 9px;
+}
+
+#art3 {
+    background-color: burlywood;
+    color: cornsilk;
+    padding: 30px;
+    width: 3000px;
+    display: flex;
+    flex-direction: column;
+    border: solid 3px;
+    border-radius: 9px;
+}
+
+#art4 {
+    background-color: burlywood;
+    color: cornsilk;
+    padding: 30px;
+    width: 3000px;
+    display: flex;
+    flex-direction: column;
+    border: solid 3px;
+    border-radius: 9px;
+}
